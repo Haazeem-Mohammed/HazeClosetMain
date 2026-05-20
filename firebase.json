@@ -1,0 +1,42 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "hazecloset-a1406",
+          "appId": "1:896013394125:android:07748aecbbdf65c2144984",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "hazecloset-a1406",
+          "configurations": {
+            "android": "1:896013394125:android:07748aecbbdf65c2144984",
+            "ios": "1:896013394125:ios:bf488bd8b21df81f144984",
+            "macos": "1:896013394125:ios:bf488bd8b21df81f144984",
+            "web": "1:896013394125:web:8546d8879c3b739f144984",
+            "windows": "1:896013394125:web:5e88d18d1c908257144984"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "896013394125",
+    "project_id": "hazecloset-a1406",
+    "storage_bucket": "hazecloset-a1406.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:896013394125:android:07748aecbbdf65c2144984",
+        "android_client_info": {
+          "package_name": "com.example.upstore"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "896013394125-bpil6rj6tmromn7j8rgbb5ksq1er36hi.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.upstore",
+            "certificate_hash": "97a0ea4bb3723dfc589d8772f90aedbbf34d2d1e"
+          }
+        },
+        {
+          "client_id": "896013394125-g7n9v0ah65mnhuoftnvn85hslf7rl9cd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkjxfmUaHFvohN8wxo7CptKiqkDTdRajM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "896013394125-g7n9v0ah65mnhuoftnvn85hslf7rl9cd.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "896013394125-44de9hq6ftqmmvidrkggrt8ehq1dq79g.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.upstore"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

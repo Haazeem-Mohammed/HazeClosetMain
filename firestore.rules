@@ -1,0 +1,33 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Products, Categories and Brands - Yaar venaalum paakalam, but Admin mattum thaan maatha mudiyum
+    match /products/{document=**} { allow read: if true; allow write: if false; }
+    match /categories/{document=**} { allow read: if true; allow write: if false; }
+    match /brands/{document=**} { allow read: if true; allow write: if false; }
+
+    // User data, Cart, Wishlist - CORRECTED FIX
+    match /users/{userId} {
+      // 1. Ithu unga main user account-ah create panna allow pannum
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+      
+      // 2. Ithu unga cart, wishlist mathiri sub-collections-ah allow pannum
+      match /{document=**} {
+        allow read, write: if request.auth != null && request.auth.uid == userId;
+      }
+    }
+    
+    // Orders collection - Strict Security
+    match /orders/{orderId} {
+      // User login aagi irukkanum AND order document-la avanga userId irukkanum
+      allow create: if request.auth != null && request.resource.data.userId == request.auth.uid;
+      
+      // User avanga order-ai mattum thaan read panna mudiyum
+      allow read: if request.auth != null && resource.data.userId == request.auth.uid;
+      
+      // Order place panna pirahu edit/delete panna koodathu
+      allow update, delete: if false; 
+    }
+  }
+}
